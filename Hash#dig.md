@@ -15,17 +15,17 @@ name = params.dig(:company, :owner, :name)
 Example:
 
 ```
-name = { company: { owner: { name: "Tan" } } }
+params = { company: { owner: { name: "Tan" } } }
 
-name[:company][:owner][:name]
+params[:company][:owner][:name]
 # => "Tan" 
-name[:company][:boss][:name]
+params[:company][:boss][:name]
 # NoMethodError: undefined method `[]' for nil:NilClass
-name[:company] && name[:company][:boss] && name[:company][:boss][:name]
+params[:company] && params[:company][:boss] && params[:company][:boss][:name]
 # => nil 
 
-name.dig(:company, :boss, :name)
+params.dig(:company, :boss, :name)
 # => nil 
-name.dig(:company, :owner, :name)
+params.dig(:company, :owner, :name)
 # => "Tan"
 ```
