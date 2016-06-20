@@ -1,3 +1,5 @@
+## `Hash#dig`
+
 Introduced in Ruby 2.3, the `Hash#dig` method supports safe navigation in collections. No more `NoMethodErrors` due to `nil` references.
 
 AntiPattern:
